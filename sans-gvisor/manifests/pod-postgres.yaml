@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: postgres-sans-gvisor
+spec:
+  nodeSelector:
+    runtime: gvisor
+  containers:
+  - name: postgres
+    image: postgres:16-alpine
+    env:
+    - name: POSTGRES_PASSWORD
+      value: labo
+    volumeMounts:
+    - name: donnees
+      mountPath: /var/lib/postgresql/data
+  volumes:
+  - name: donnees
+    emptyDir: {}

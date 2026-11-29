@@ -1,0 +1,7 @@
+===== Temps de démarrage (runc) - 5 essais =====
+Essai 1 : 2.88 s
+Essai 2 : 2.61 s
+Essai 3 : 3.32 s
+Essai 4 : 2.46 s
+Essai 5 : 2.48 s
+Moyenne : 2.75 s

@@ -1,0 +1,17 @@
+===== Pod sans gVisor : processus nginx =====
+    PID USER       RSS COMMAND
+  26569 root      6084 nginx: master process nginx -g daemon off;
+  26630 systemd+  2676 nginx: worker process
+  26632 systemd+  2676 nginx: worker process
+TOTAL : 11.2 Mo
+
+===== Pod avec gVisor : processus runsc =====
+    PID USER       RSS COMMAND
+  26428 root     18324 containerd-shim
+  26451 root     10244 exe
+  26455 root     45408 3
+  26456 root         8 runsc-fd-parkin
+  26480 root     11252 runsc
+  26611 root     10760 exe
+  26654 root     11080 runsc
+TOTAL : 104.6 Mo

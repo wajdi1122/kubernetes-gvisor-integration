@@ -1,0 +1,29 @@
+===== Test 9 : opérations sensibles (test-avec-gvisor) =====
+--- 9a. Monter un système de fichiers ---
+mount: permission denied (are you root?)
+command terminated with exit code 1
+(code retour : 1)
+
+--- 9b. Symboles du noyau (/proc/kallsyms) ---
+wc: /proc/kallsyms: No such file or directory
+head: /proc/kallsyms: No such file or directory
+command terminated with exit code 1
+(code retour : 1)
+
+--- 9c. Socket brut (ping) ---
+PING 127.0.0.1 (127.0.0.1): 56 data bytes
+64 bytes from 127.0.0.1: seq=0 ttl=42 time=0.276 ms
+
+--- 127.0.0.1 ping statistics ---
+1 packets transmitted, 1 packets received, 0% packet loss
+round-trip min/avg/max = 0.276/0.276/0.276 ms
+(code retour : 0)
+
+--- 9d. Capacités du processus ---
+CapInh:	0000000000000000
+CapPrm:	00000000a80405fb
+CapEff:	00000000a80405fb
+CapBnd:	00000000a80405fb
+CapAmb:	0000000000000000
+(code retour : 0)
+

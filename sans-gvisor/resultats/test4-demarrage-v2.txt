@@ -1,0 +1,12 @@
+===== Temps de démarrage v2 (runc) - 7 essais =====
+Essai 1 : 2.25 s
+Essai 2 : 2.12 s
+Essai 3 : 2.31 s
+Essai 4 : 2.68 s
+Essai 5 : 2.48 s
+Essai 6 : 2.58 s
+Essai 7 : 2.72 s
+Moyenne : 2.45 s
+Médiane : 2.48 s
+Min     : 2.12 s
+Max     : 2.72 s

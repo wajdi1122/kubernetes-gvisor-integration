@@ -1,0 +1,9 @@
+===== Test 5a : calcul pur (awk, 3 essais) =====
+real	0m 9.22s
+real	0m 10.08s
+real	0m 6.60s
+
+===== Test 5b : appels système (dd 1 octet x 500000, 3 essais) =====
+500000 bytes (488.3KB) copied, 18.056761 seconds, 27.0KB/s
+500000 bytes (488.3KB) copied, 17.994890 seconds, 27.1KB/s
+500000 bytes (488.3KB) copied, 26.990196 seconds, 18.1KB/s

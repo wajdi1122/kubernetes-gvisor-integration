@@ -1,0 +1,17 @@
+===== Test 7 : réseau (test-sans-gvisor, IP 10.42.1.29) =====
+10 000 requêtes, 10 en parallèle, 3 essais
+--- Essai 1 ---
+Failed requests:        0
+Requests per second:    1331.81 [#/sec] (mean)
+Time per request:       7.509 [ms] (mean)
+  99%     23
+--- Essai 2 ---
+Failed requests:        0
+Requests per second:    1167.93 [#/sec] (mean)
+Time per request:       8.562 [ms] (mean)
+  99%     31
+--- Essai 3 ---
+Failed requests:        0
+Requests per second:    1421.50 [#/sec] (mean)
+Time per request:       7.035 [ms] (mean)
+  99%     23

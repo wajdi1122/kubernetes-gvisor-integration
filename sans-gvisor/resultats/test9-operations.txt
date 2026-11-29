@@ -1,0 +1,30 @@
+===== Test 9 : opérations sensibles (test-sans-gvisor) =====
+--- 9a. Monter un système de fichiers ---
+mount: mounting none on /mnt failed: Permission denied
+command terminated with exit code 255
+(code retour : 255)
+
+--- 9b. Symboles du noyau (/proc/kallsyms) ---
+171951 /proc/kallsyms
+0000000000000000 A fixed_percpu_data
+0000000000000000 A __per_cpu_start
+0000000000000000 A cpu_debug_store
+(code retour : 0)
+
+--- 9c. Socket brut (ping) ---
+PING 127.0.0.1 (127.0.0.1): 56 data bytes
+64 bytes from 127.0.0.1: seq=0 ttl=64 time=0.069 ms
+
+--- 127.0.0.1 ping statistics ---
+1 packets transmitted, 1 packets received, 0% packet loss
+round-trip min/avg/max = 0.069/0.069/0.069 ms
+(code retour : 0)
+
+--- 9d. Capacités du processus ---
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+(code retour : 0)
+

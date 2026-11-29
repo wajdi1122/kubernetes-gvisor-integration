@@ -1,0 +1,15 @@
+===== Test 6b : disque (test-sans-gvisor) =====
+--- Écriture 200 Mo (blocs de 1 Mo, avec fsync) ---
+209715200 bytes (200.0MB) copied, 0.889764 seconds, 224.8MB/s
+209715200 bytes (200.0MB) copied, 0.946435 seconds, 211.3MB/s
+209715200 bytes (200.0MB) copied, 0.964353 seconds, 207.4MB/s
+
+--- Lecture 200 Mo (blocs de 1 Mo) ---
+209715200 bytes (200.0MB) copied, 0.068871 seconds, 2.8GB/s
+209715200 bytes (200.0MB) copied, 0.074420 seconds, 2.6GB/s
+209715200 bytes (200.0MB) copied, 0.079958 seconds, 2.4GB/s
+
+--- Création de 1000 petits fichiers ---
+real	0m 0.07s
+real	0m 0.08s
+real	0m 0.07s

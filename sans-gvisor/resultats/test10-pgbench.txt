@@ -1,0 +1,24 @@
+===== Test 10 : pgbench (postgres-sans-gvisor) =====
+--- Initialisation (échelle 5 = 500 000 comptes) ---
+done in 2.39 s (drop tables 0.01 s, create tables 0.04 s, client-side generate 1.61 s, vacuum 0.16 s, primary keys 0.57 s).
+--- Essai 1 : 4 clients, 15 secondes ---
+progress: 5.0 s, 275.7 tps, lat 14.348 ms stddev 53.918, 0 failed
+progress: 10.0 s, 199.5 tps, lat 20.123 ms stddev 22.647, 0 failed
+progress: 15.0 s, 224.2 tps, lat 17.825 ms stddev 11.177, 0 failed
+number of failed transactions: 0 (0.000%)
+latency average = 17.115 ms
+tps = 233.370145 (without initial connection time)
+--- Essai 2 : 4 clients, 15 secondes ---
+progress: 5.0 s, 119.8 tps, lat 33.194 ms stddev 204.665, 0 failed
+progress: 10.0 s, 200.9 tps, lat 19.901 ms stddev 18.625, 0 failed
+progress: 15.0 s, 211.6 tps, lat 18.868 ms stddev 12.276, 0 failed
+number of failed transactions: 0 (0.000%)
+latency average = 22.500 ms
+tps = 177.487688 (without initial connection time)
+--- Essai 3 : 4 clients, 15 secondes ---
+progress: 5.0 s, 243.5 tps, lat 16.329 ms stddev 10.346, 0 failed
+progress: 10.0 s, 226.9 tps, lat 17.615 ms stddev 15.222, 0 failed
+progress: 15.0 s, 236.8 tps, lat 16.849 ms stddev 10.667, 0 failed
+number of failed transactions: 0 (0.000%)
+latency average = 16.933 ms
+tps = 235.830825 (without initial connection time)

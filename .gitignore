@@ -1,0 +1,20 @@
+
+# Vagrant state and VM SSH keys
+.vagrant/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs and temporary outputs
+*.log
+tmp/
+temp/

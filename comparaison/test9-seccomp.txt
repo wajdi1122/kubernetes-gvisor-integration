@@ -1,0 +1,8 @@
+== PID 26569 : nginx: master process nginx -g daemon of ==
+NoNewPrivs:	0
+Seccomp:	0
+Seccomp_filters:	0
+== PID 26455 : runsc-sandbox --root=/run/containerd/run ==
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1

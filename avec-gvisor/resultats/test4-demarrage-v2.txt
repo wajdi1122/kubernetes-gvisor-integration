@@ -1,0 +1,12 @@
+===== Temps de démarrage v2 (gvisor) - 7 essais =====
+Essai 1 : 405.33 s
+Essai 2 : 3.04 s
+Essai 3 : 9.53 s
+Essai 4 : 11.84 s
+Essai 5 : 2.80 s
+Essai 6 : 3.14 s
+Essai 7 : 17.70 s
+Moyenne : 64.77 s
+Médiane : 9.53 s
+Min     : 2.80 s
+Max     : 405.33 s

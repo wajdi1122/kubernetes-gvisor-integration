@@ -1,0 +1,9 @@
+===== Test 6a : copie de 500 Mo par blocs =====
+--- Blocs de 4k (128000 blocs), 3 essais ---
+524288000 bytes (500.0MB) copied, 5.220394 seconds, 95.8MB/s
+524288000 bytes (500.0MB) copied, 5.781208 seconds, 86.5MB/s
+524288000 bytes (500.0MB) copied, 4.767289 seconds, 104.9MB/s
+--- Blocs de 64k (8000 blocs), 3 essais ---
+524288000 bytes (500.0MB) copied, 0.485189 seconds, 1.0GB/s
+524288000 bytes (500.0MB) copied, 0.403106 seconds, 1.2GB/s
+524288000 bytes (500.0MB) copied, 0.572445 seconds, 873.4MB/s

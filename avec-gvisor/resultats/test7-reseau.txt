@@ -1,0 +1,17 @@
+===== Test 7 : réseau (test-avec-gvisor, IP 10.42.1.30) =====
+10 000 requêtes, 10 en parallèle, 3 essais, pause de 60 s
+--- Essai 1 ---
+Failed requests:        0
+Requests per second:    223.73 [#/sec] (mean)
+Time per request:       44.698 [ms] (mean)
+  99%    116
+(code retour : 0)
+--- Essai 2 ---
+error: error reading from error stream: next reader: read tcp 127.0.0.1:39644->127.0.0.1:6443: i/o timeout
+(code retour : 1)
+--- Essai 3 ---
+Failed requests:        0
+Requests per second:    225.93 [#/sec] (mean)
+Time per request:       44.262 [ms] (mean)
+  99%    103
+(code retour : 0)

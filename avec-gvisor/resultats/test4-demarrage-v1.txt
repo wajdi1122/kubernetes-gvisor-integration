@@ -1,0 +1,7 @@
+===== Temps de démarrage (gvisor) - 5 essais =====
+Essai 1 : 3.22 s
+Essai 2 : 45.65 s
+Essai 3 : 11.06 s
+Essai 4 : 9.69 s
+Essai 5 : 5.89 s
+Moyenne : 15.10 s

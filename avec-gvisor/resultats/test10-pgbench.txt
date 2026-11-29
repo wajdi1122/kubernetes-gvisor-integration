@@ -1,0 +1,21 @@
+===== Test 10 : pgbench (postgres-avec-gvisor) =====
+--- Initialisation (échelle 5 = 500 000 comptes) ---
+done in 9.85 s (drop tables 0.03 s, create tables 0.30 s, client-side generate 4.77 s, vacuum 1.43 s, primary keys 3.33 s).
+--- Essai 1 : 4 clients, 15 secondes ---
+progress: 7.0 s, 23.5 tps, lat 91.493 ms stddev 246.451, 0 failed
+progress: 10.0 s, 65.4 tps, lat 107.209 ms stddev 386.493, 0 failed
+progress: 15.0 s, 67.4 tps, lat 59.525 ms stddev 120.048, 0 failed
+number of failed transactions: 0 (0.000%)
+latency average = 80.444 ms
+tps = 49.573891 (without initial connection time)
+--- Essai 2 : 4 clients, 15 secondes ---
+progress: 5.0 s, 59.0 tps, lat 62.822 ms stddev 37.738, 0 failed
+progress: 10.0 s, 63.1 tps, lat 63.207 ms stddev 28.399, 0 failed
+progress: 15.0 s, 61.3 tps, lat 65.059 ms stddev 54.448, 0 failed
+number of failed transactions: 0 (0.000%)
+latency average = 64.057 ms
+tps = 61.581967 (without initial connection time)
+--- Essai 3 : 4 clients, 15 secondes ---
+progress: 5.0 s, 33.2 tps, lat 96.284 ms stddev 76.009, 0 failed
+E1127 14:44:40.370225   30038 v2.go:168] "Copying stderr failed" err="next reader: read tcp 127.0.0.1:52790->127.0.0.1:6443: i/o timeout"
+E1127 14:44:40.372289   30038 v2.go:151] "Copying stdout failed" err="next reader: read tcp 127.0.0.1:52790->127.0.0.1:6443: i/o timeout"
